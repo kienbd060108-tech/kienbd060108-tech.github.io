@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TRS5 Part 2 · Vocab Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@500;600&family=Lora:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('trs5_theme');
+          if (saved === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-Rva-TEU1.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/vendor-D5UjzvWI.js">
+    <link rel="modulepreload" crossorigin href="./assets/q-unit1-rEXqpUc5.js">
+    <link rel="modulepreload" crossorigin href="./assets/q-unit2-DaKuuUZu.js">
+    <link rel="modulepreload" crossorigin href="./assets/q-unit3-B7JFQnbI.js">
+    <link rel="modulepreload" crossorigin href="./assets/q-unit4-BKIOM0bD.js">
+    <link rel="modulepreload" crossorigin href="./assets/q-unit5-sbz72eUn.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-BNodZaRo.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
